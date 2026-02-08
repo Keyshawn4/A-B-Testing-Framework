@@ -220,7 +220,16 @@ print(f"P-value: {comparison['treatment_vs_control']['p_value']:.4f}")
 
 Run the test suite:
 ```bash
-python -m pytest tests/
+python -m unittest discover tests/
+```
+
+Or run individual test files:
+```bash
+python -m unittest tests.test_experiment
+python -m unittest tests.test_assignment
+python -m unittest tests.test_events
+python -m unittest tests.test_analyzer
+python -m unittest tests.test_metrics
 ```
 
 Test coverage includes:
